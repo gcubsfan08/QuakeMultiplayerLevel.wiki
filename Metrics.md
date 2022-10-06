@@ -4,12 +4,12 @@ Half cover height - 48 Quake Units
 
 Full cover height - 80 Quake Units
 
-Easy jump height - easy jumps up will be this height. 
+Easy jump height - 32 Quake Units 
 
-Max jump height - harder jumps up will be this height.
+Max jump height - 48 Quake Units
 
-Rocket jump height - jumps that require rocket jumping will be this height
+Rocket jump height - 80 Quake Units
 
-Easy jump length - easy jumpable gaps will be this long.
+Easy jump length - 64 Quake Units
 
-Hard jump length - harder jumpable gaps will be this long.
+Hard jump length - 112 Quake Units
