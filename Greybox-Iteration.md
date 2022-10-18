@@ -31,3 +31,11 @@ One thing that I very much did not like was that these bridges from the original
 ![2022-10-18 (4)](https://user-images.githubusercontent.com/93947261/196487514-4e0e3ef0-e528-4f11-970d-4df59dcd4e6c.png)
 
 Not including the props nor the architectural designs, I wanted this corridor to invoke a feeling of walking through a puddled cave. I created terrain by manipulating the vertices of some brushes in between the ground and the water. With the textures and lighting eventually going to be added, I think this will just add to the theming of the cave setting in my map.
+
+I also added some architectural details, props, and sculptural nuances to try and convey my theme. Pickups, chains, torches, arches, and terrain were added. Here are a few screenshots down below that have some of those added elements.
+
+![2022-10-18 (6)](https://user-images.githubusercontent.com/93947261/196496280-617150b1-e535-4e09-84f4-18cccb1e237e.png)
+
+![2022-10-18 (7)](https://user-images.githubusercontent.com/93947261/196496319-b528fa42-9ed7-4d08-b19c-4562f3cb1edb.png)
+
+![2022-10-18 (8)](https://user-images.githubusercontent.com/93947261/196496350-1ed4a66a-cdd6-4670-8d4c-2e4ff1b836b1.png)
