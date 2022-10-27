@@ -1,0 +1,3 @@
+From my last version of the map, I had done some iterations to my level. I removed all of the prototype wads and I replaced them with my actual textures that I was going to use for my brushes. I had also changed some of my geometry where the water meets land to make it more realistic than before. I also included some more pickups in my map and put in my lighting for the entire level.
+
+After those changes that I mentioned, I had wanted to perform another playtest, but this time with a bigger audience of players. After my third and final playtest, I had collected the data from my testers and compared that to my previous test results from my last two playtests.
